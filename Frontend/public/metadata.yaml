@@ -1,0 +1,25 @@
+description: Ultralytics best model trained on data.yaml
+author: Ultralytics
+date: '2026-02-05T09:28:31.480969'
+version: 8.4.11
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: book
+  1: laptop
+  2: phone
+  3: tab
+  4: watch
+args:
+  batch: 1
+  half: false
+  int8: false
+  nms: false
+channels: 3
+end2end: false
